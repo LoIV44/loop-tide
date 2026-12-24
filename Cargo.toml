@@ -1,0 +1,6 @@
+[package]
+name = "loop-tide"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Pack evenly spaced percussion hits into a MIDI loop."
